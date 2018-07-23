@@ -1,3 +1,5 @@
+## Usage 
+
 A `<subst>` tag is used like in the following example:
 ```xml
 <subst>
@@ -7,3 +9,18 @@ A `<subst>` tag is used like in the following example:
 ```
 
 The `<add>` tag will always appear before `<del>` tag.
+
+## `rend` types of child nodes
+* ### `rend` types of `<add>`
+  * `"overwriting"`
+* ### `rend` types of `<del>`
+  * `"scratchout"`
+  * `"strikethrough"`
+  * `"overwriting"`
+
+
+## In Find and Replace
+* To find all `<subst>` with `<del>` in front of `<add>`:
+```regexp
+<subst>\s*<del [\s\w="-]+>.+</del>\s*<add [\s\w="-]+>.*</add>\s*</subst>
+```
