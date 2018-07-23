@@ -27,5 +27,5 @@ The `<add>` tag will always appear before `<del>` tag.
 ## In Find and Replace
 * To find all `<subst>` with `<del>` in front of `<add>`:
 ```regexp
-<subst>\s*<del [\s\w="-]+>.+</del>\s*<add [\s\w="-]+>.*</add>\s*</subst>
+<subst>\s*<del ([\s\w="-]+)>(.+)</del>\s*<add ([\s\w="-]+)>(.*)</add>\s*</subst>
 ```
