@@ -10,13 +10,18 @@ A `<subst>` tag is used like in the following example:
 
 The `<add>` tag will always appear before `<del>` tag.
 
+## Default attributes
+* For `<add>`, `rend="overwriting"`
+* For `<del>`, `rend="erasure"`
+
 ## `rend` types of child nodes
 * ### `rend` types of `<add>`
-  * `"overwriting"`
+  * `"overwriting"` (default)
 * ### `rend` types of `<del>`
   * `"scratchout"`
   * `"strikethrough"`
   * `"overwriting"`
+  * `"erasure"` (default)
 
 
 ## In Find and Replace
