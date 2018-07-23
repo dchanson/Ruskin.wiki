@@ -8,21 +8,34 @@ A `<subst>` tag is used like in the following example:
 <subst>
 ```
 
-The `<add>` tag will always appear before `<del>` tag.
+The `<add>` tag must always appear before `<del>` tag.
 
-## Default attributes
-* For `<add>`, `rend="overwriting"`
-* For `<del>`, `rend="erasure"`
+## `<add>` node
+* `rend`: How to render this node
+  * `"overwriting"`
+  * `"linenumber-right-JR"`
+  * `"linenumber-left-JR"`
+  * `"above"`
+  * `""` (default)
+* `type`:
+  * `"runover"`
+* `quantity`:
+* `unit`: 
+* `place`: 
+  * `above`
+  * `below`
+  * `margin`
+  * `right`
+  * `margin_left`
 
-## `rend` types of child nodes
-* ### `rend` types of `<add>`
-  * `"overwriting"` (default)
-* ### `rend` types of `<del>`
+## `<del>` node
+* `rend`:
   * `"scratchout"`
   * `"strikethrough"`
   * `"overwriting"`
-  * `"erasure"` (default)
-
+  * `"erasure"`
+  * `"underline"` 
+  * `""` (default)
 
 ## In Find and Replace
 * To find all `<subst>` with `<del>` in front of `<add>`:
