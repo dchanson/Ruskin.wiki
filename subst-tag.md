@@ -12,26 +12,29 @@ The `<add>` tag must always appear before `<del>` tag.
 
 ## `<add>` node
 * `rend`: How to render this node
-  * `"overwriting"`
   * `""` (default)
+  * `"overwriting"`
   * `"linenumber-right-JR"`
   * `"linenumber-left-JR"`
 * `type`:
   * `"runover"`
 * `place`: 
-  * `above`
-  * `below`
-  * `margin`
-  * `right`
-  * `margin_left`
+  * `"above"`
+  * `"below"`
+  * `"margin"`
+  * `"right"`
+  * `"margin-left"`
+  * `"margin-right"`
+  
 
 ## `<del>` node
 * `rend`:
+  * `""` (default)
   * `"scratchout"`
   * `"strikethrough"`
   * `"erasure"`
   * `"underline"` 
-  * `""` (default)
+
 
 ## In Find and Replace
 * To find all `<subst>` with `<del>` in front of `<add>`:
