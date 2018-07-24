@@ -13,10 +13,9 @@ The `<add>` tag must always appear before `<del>` tag.
 ## `<add>` node
 * `rend`: How to render this node
   * `"overwriting"`
+  * `""` (default)
   * `"linenumber-right-JR"`
   * `"linenumber-left-JR"`
-  * `"above"`
-  * `""` (default)
 * `type`:
   * `"runover"`
 * `quantity`:
