@@ -18,8 +18,6 @@ The `<add>` tag must always appear before `<del>` tag.
   * `"linenumber-left-JR"`
 * `type`:
   * `"runover"`
-* `quantity`:
-* `unit`: 
 * `place`: 
   * `above`
   * `below`
@@ -31,7 +29,6 @@ The `<add>` tag must always appear before `<del>` tag.
 * `rend`:
   * `"scratchout"`
   * `"strikethrough"`
-  * `"overwriting"`
   * `"erasure"`
   * `"underline"` 
   * `""` (default)
