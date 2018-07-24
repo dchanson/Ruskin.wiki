@@ -16,8 +16,8 @@ The `<add>` tag must always appear before `<del>` tag.
   * `"overwriting"`
   * `"linenumber-right-JR"`
   * `"linenumber-left-JR"`
-* `type`:
-  * `"runover"`
+  * `"counterclockwise"`
+  * `"clockwise"`
 * `place`: 
   * `"above"`
   * `"below"`
